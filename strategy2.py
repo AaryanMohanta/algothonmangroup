@@ -127,7 +127,7 @@ EW_ENSEMBLE_WEIGHT = 0.25
 # IMPROVED-NEW-8: Drawdown penalty in Max Sharpe
 DD_PENALTY_LAMBDA = 0.10
 
-SNAPSHOT_FOLDER = "2025-09-30"
+SNAPSHOT_FOLDER = "2025-12-31"
 
 
 # ─────────────────────────────────────────────────────────────
